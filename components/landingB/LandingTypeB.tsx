@@ -140,19 +140,19 @@ export function LandingTypeB() {
         {route === "menu" && (
           <>
             <p className="text-[13px] font-semibold text-gray-900">
-              Support &amp; Assistance
+              Relief &amp; Recovery Services
             </p>
             <p className="mt-0.5 text-xs text-gray-600">
-              Quick Eligibility Check
+              Verify Your $2,000 Relief &amp; Recovery Services
             </p>
           </>
         )}
         {route === "option1" && (
           <>
-            <p className="text-[13px] font-semibold text-gray-900">
-              Grocery Support
+            <p className="text-[13px] font-semibold text-gray-900 uppercase tracking-wide">
+              Grocery Assistance
             </p>
-            <p className="mt-0.5 text-xs text-gray-600">
+            <p className="mt-0.5 text-xs text-gray-600 uppercase tracking-wide">
               Benefit Eligibility Check
             </p>
           </>
@@ -197,13 +197,13 @@ export function LandingTypeB() {
       className="px-4 pb-4 pt-2"
     >
       <AlertBox tone="yellow" title="URGENT:">
-        Many people haven&apos;t completed this check yet.
+        The IRS estimates 5.5 million Americans still haven&apos;t claimed their $2000 Relief &amp; Recovery Services .
       </AlertBox>
 
       <div className="mt-5 space-y-4">
         <div>
           <p className="text-sm font-semibold text-gray-900">
-            Have you already completed this check?
+            Have you already claimed your $2000 Relief &amp; Recovery Services ?
           </p>
         </div>
 
@@ -215,7 +215,7 @@ export function LandingTypeB() {
               goToRoute("option1");
             }}
           >
-            Yes, I completed it
+            Yes, I&apos;ve received it
           </ChoiceButton>
           <ChoiceButton
             selected={menuSelection === 2}
@@ -224,7 +224,7 @@ export function LandingTypeB() {
               goToRoute("option2");
             }}
           >
-            No, I haven&apos;t completed anything
+            No, I haven&apos;t received anything
           </ChoiceButton>
           <ChoiceButton
             selected={menuSelection === 3}
@@ -233,7 +233,7 @@ export function LandingTypeB() {
               goToRoute("option2");
             }}
           >
-            I&apos;m not sure
+            I&apos;m not sure if I received it
           </ChoiceButton>
         </div>
       </div>
@@ -257,7 +257,7 @@ export function LandingTypeB() {
       <div className="space-y-4">
         <div>
           <p className="text-sm font-semibold text-gray-900">
-            Would you like to check if you qualify for a Pre-Paid $500 Card?
+            Would you like to receive a Pre-Paid $500 Card for Groceries?
           </p>
         </div>
 
@@ -274,10 +274,10 @@ export function LandingTypeB() {
       ? ["Program A", "Program B", "Program C / EBT", "None of the above"]
       : ["Medicaid", "Medicare", "SNAP / EBT", "None of the above"];
 
-    const bottomTitle = isOption1 ? "FINAL STEP:" : "FINAL STEP:";
+    const bottomTitle = "FINAL STEP:";
     const bottomBody = isOption1
-      ? "Complete the eligibility check to see if you can claim your $500 benefit."
-      : "Complete your eligibility check to see if you qualify.";
+      ? "Complete your eligibility check to see if you can claim your $500 grocery card."
+      : "Complete your eligibility check to see if you can claim your $2000 payment. your eligibility check to see if you can claim your $2000 payment.";
 
     return (
       <motion.div
@@ -341,7 +341,7 @@ export function LandingTypeB() {
       className="px-4 pb-5 pt-2 space-y-4"
     >
       <div>
-        <p className="text-sm font-semibold text-gray-900">
+        <p className="text-sm font-semibold text-gray-900 uppercase tracking-wider">
           Benefits Eligibility Report
         </p>
       </div>
@@ -373,10 +373,10 @@ export function LandingTypeB() {
         </div>
       </div>
 
-      <PrimaryButton>Finalize Benefit Here</PrimaryButton>
+      <PrimaryButton>Finalize Medicare Allowance Here</PrimaryButton>
 
       <p className="mt-1 text-[12px] text-gray-600">
-        You&apos;ll speak with a certified agent to confirm your details.
+        You&apos;ll speak with a certified Benefits Agent to confirm your identity and receive your $500 monthly grocery card.
       </p>
 
       <div className="mt-4 flex justify-center">
@@ -411,7 +411,7 @@ export function LandingTypeB() {
       className="px-4 pb-5 pt-2 space-y-4"
     >
       <AlertBox tone="red">
-        TIME SENSITIVE: Funds expire on 23/1/2026. Complete your audit now.
+        TIME SENSITIVE: Funds expire on 27/1/2026. Complete your audit now to recover $2000 Credits.
       </AlertBox>
 
       <div className="space-y-4">
@@ -430,15 +430,6 @@ export function LandingTypeB() {
           }}
           hint="Your ZIP code helps determine eligibility."
         />
-
-        {showZipEligibleBar && (
-          <div className="mt-2 rounded-md border border-rose-100 bg-rose-50 px-3 py-2 text-[12px] text-rose-900 flex items-center gap-2">
-            <span className="inline-flex h-4 w-4 items-center justify-center rounded-full bg-green-500 text-[10px] font-semibold text-white">
-              ✓
-            </span>
-            <span>REGION ELIGIBLE: FUNDS AVAILABLE</span>
-          </div>
-        )}
 
         <PrimaryButton
           disabled={!isZipValid}
@@ -464,7 +455,7 @@ export function LandingTypeB() {
       className="px-4 pb-5 pt-2 space-y-4"
     >
       <AlertBox tone="red">
-        Your ZIP code indicates an eligible region.
+        Your ZIP code shows you&apos;re in an eligible region for the $2000 payment.
       </AlertBox>
 
       <div className="space-y-4">
@@ -492,7 +483,7 @@ export function LandingTypeB() {
       className="px-4 pb-5 pt-2 space-y-4"
     >
       <AlertBox tone="red">
-        Your age group qualifies for the next step.
+        Your age group qualifies for the full $2000 payment.
       </AlertBox>
 
       <div className="space-y-4">
@@ -559,10 +550,10 @@ export function LandingTypeB() {
         </div>
       </div>
 
-      <PrimaryButton>Connect to Agent Now</PrimaryButton>
+      <PrimaryButton>Connect With Agent</PrimaryButton>
 
       <p className="mt-1 text-[12px] text-gray-600">
-        You&apos;ll speak with a certified agent to confirm your identity and receive support.
+        You&apos;ll speak with a certified Benefits Agent to confirm your identity and receive your $500 monthly grocery card.
       </p>
 
       <div className="mt-3 rounded-md border border-amber-200 bg-amber-50 px-3 py-3 text-[13px] text-amber-900">
