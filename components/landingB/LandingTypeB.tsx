@@ -12,6 +12,7 @@ import { CountdownTimer } from "./ui/CountdownTimer";
 import { AnimatedNumber } from "./ui/AnimatedNumber";
 import { cardGradients } from "./assets";
 import { SplashScreen } from "./SplashScreen";
+import { CreditCardDisplay } from "./ui/CreditCardDisplay";
 
 type Route = "splash" | "menu" | "option1" | "option2";
 
@@ -379,15 +380,8 @@ export function LandingTypeB() {
         You&apos;ll speak with a certified Benefits Agent to confirm your identity and receive your $500 monthly grocery card.
       </p>
 
-      <div className="mt-4 flex justify-center">
-        <div className="relative h-20 w-40">
-          <div
-            className={`absolute inset-0 rounded-xl ${cardGradients.primary} shadow-md`}
-          />
-          <div
-            className={`absolute -right-4 top-4 h-full w-full rotate-3 rounded-xl ${cardGradients.secondary} shadow-lg`}
-          />
-        </div>
+      <div className="mt-6 flex justify-center">
+        <CreditCardDisplay type="medicare" />
       </div>
 
       <button
@@ -562,15 +556,8 @@ export function LandingTypeB() {
         <CountdownTimer initialSeconds={180} />
       </div>
 
-      <div className="mt-4 flex justify-center">
-        <div className="relative h-20 w-40">
-          <div
-            className={`absolute inset-0 rounded-xl ${cardGradients.primary} shadow-md`}
-          />
-          <div
-            className={`absolute -right-4 top-4 h-full w-full rotate-3 rounded-xl ${cardGradients.secondary} shadow-lg`}
-          />
-        </div>
+      <div className="mt-6 flex justify-center">
+        <CreditCardDisplay type="recovery" />
       </div>
 
       <button
