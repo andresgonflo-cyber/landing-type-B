@@ -10,7 +10,6 @@ import { PrimaryButton } from "./ui/PrimaryButton";
 import { TextInput } from "./ui/TextInput";
 import { CountdownTimer } from "./ui/CountdownTimer";
 import { AnimatedNumber } from "./ui/AnimatedNumber";
-import { cardGradients } from "./assets";
 import { SplashScreen } from "./SplashScreen";
 import { CreditCardDisplay } from "./ui/CreditCardDisplay";
 
