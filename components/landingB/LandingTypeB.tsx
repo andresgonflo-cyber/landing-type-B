@@ -139,38 +139,38 @@ export function LandingTypeB() {
       <div>
         {route === "menu" && (
           <>
-            <p className="text-sm font-semibold text-gray-900">
+            <p className="text-[16px] font-semibold text-gray-900">
               Relief &amp; Recovery Services
             </p>
-            <p className="mt-0.5 text-xs text-gray-600">
+            <p className="mt-0.5 text-[12px] text-gray-600">
               Verify Your $2,000 Relief &amp; Recovery Services
             </p>
           </>
         )}
         {route === "option1" && (
           <>
-            <p className="text-sm font-semibold text-gray-900 uppercase tracking-wide">
+            <p className="text-[16px] font-semibold text-gray-900 uppercase tracking-wide">
               Grocery Assistance
             </p>
-            <p className="mt-0.5 text-xs text-gray-600 uppercase tracking-wide">
+            <p className="mt-0.5 text-[12px] text-gray-600 uppercase tracking-wide">
               Benefit Eligibility Check
             </p>
           </>
         )}
         {route === "option2" && stepIndex === 4 && (
           <>
-            <p className="text-sm font-semibold text-gray-900">
+            <p className="text-[16px] font-semibold text-gray-900">
               Assistance Audit Report
             </p>
-            <p className="mt-0.5 text-xs text-gray-600">Review your results</p>
+            <p className="mt-0.5 text-[12px] text-gray-600">Review your results</p>
           </>
         )}
         {route === "option2" && stepIndex !== 4 && (
           <>
-            <p className="text-sm font-semibold text-gray-900">
+            <p className="text-[16px] font-semibold text-gray-900">
               Assistance Audit
             </p>
-            <p className="mt-0.5 text-xs text-gray-600">
+            <p className="mt-0.5 text-[12px] text-gray-600">
               Quick Eligibility Steps
             </p>
           </>
@@ -341,7 +341,7 @@ export function LandingTypeB() {
       className="px-4 pb-5 pt-2 space-y-4"
     >
       <div>
-        <p className="text-sm font-semibold text-gray-900 uppercase tracking-wider">
+        <p className="text-[16px] font-semibold text-gray-900 uppercase tracking-wider">
           Benefits Eligibility Report
         </p>
       </div>
